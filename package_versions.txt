@@ -60,7 +60,7 @@ egl-wayland                                    4:1.1.24-1                  alpm
 egl-x11                                        1.0.6-1                     alpm                           
 eglexternalplatform                            1.2.1-1                     alpm                           
 exiv2                                          0.28.9-1                    alpm                           
-expat                                          2.10.0-1                    alpm                           
+expat                                          2.11.0-1                    alpm                           
 fcft                                           3.3.3-1                     alpm                           
 ffmpeg                                         2:9.1-2                     alpm                           
 fftw                                           3.3.11-1                    alpm                           
@@ -215,7 +215,7 @@ libbsd                                         0.12.2-2                    alpm
 libbytesize                                    2.12-3                      alpm                           
 libcanberra                                    1:0.30+r2+gc0620e4-6        alpm                           
 libcap                                         2.78-1                      alpm                           
-libcap-ng                                      0.9.6-1                     alpm                           
+libcap-ng                                      1.0-1                       alpm                           
 libcdio                                        2.4.0-1                     alpm                           
 libcdio-paranoia                               10.2+2.0.2-3                alpm                           
 libcloudproviders                              0.4.2-1                     alpm                           
@@ -240,7 +240,7 @@ libev                                          4.33-5                      alpm
 libevdev                                       1.14.0-1                    alpm                           
 libevent                                       2.1.13-3                    alpm                           
 libexif                                        0.6.26-1                    alpm                           
-libffi                                         3.8.1-1                     alpm                           
+libffi                                         3.8.2-1                     alpm                           
 libfontenc                                     1.1.10-1                    alpm                           
 libgcc                                         16.2.1+r23+gd564253eb6c8-1  alpm                           
 libgcrypt                                      1.12.4-1                    alpm                           
@@ -324,7 +324,7 @@ libtool                                        2.6.2-5                     alpm
 libtsan                                        16.2.1+r23+gd564253eb6c8-1  alpm                           
 libubsan                                       16.2.1+r23+gd564253eb6c8-1  alpm                           
 libunibreak                                    7.0-1                       alpm                           
-libunistring                                   1.4.2-1                     alpm                           
+libunistring                                   1.5-1                       alpm                           
 libunwind                                      1.8.3-1                     alpm                           
 liburing                                       2.15-1                      alpm                           
 libusb                                         1.0.30-1                    alpm                           
@@ -446,7 +446,7 @@ poppler-qt6                                    26.11.0-1                   alpm
 popt                                           1.19-2                      alpm                           
 portaudio                                      1:19.7.0-4                  alpm                           
 procps-ng                                      4.0.7-1                     alpm                           
-protobuf                                       36.1-1                      alpm                           
+protobuf                                       36.2-1                      alpm                           
 psmisc                                         23.7-2                      alpm                           
 purpose                                        6.32.0-1                    alpm                           
 pyaaf2                                         1.7.1                       python                         
