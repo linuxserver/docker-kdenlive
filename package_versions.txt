@@ -72,7 +72,7 @@ fmt                                            12.2.0-1                    alpm
 fontconfig                                     2:2.18.4-1                  alpm                           
 foot                                           1.28.0-2                    alpm                           
 freetype2                                      2.15.0-1                    alpm                           
-frei0r-plugins                                 3.7.1-2                     alpm                           
+frei0r-plugins                                 3.9.0-1                     alpm                           
 fribidi                                        1.0.18-1                    alpm                           
 fuse-common                                    3.18.3-1                    alpm                           
 fuse-overlayfs                                 1.18-1                      alpm                           
@@ -140,7 +140,7 @@ jq                                             1.8.2-1                     alpm
 js                                             1.0.0                       npm                            
 json-c                                         0.19-1                      alpm                           
 json-glib                                      1.10.8-1                    alpm                           
-kaccounts-integration                          26.08.3-1                   alpm                           
+kaccounts-integration                          26.12.0-1                   alpm                           
 karchive                                       6.32.0-1                    alpm                           
 kbd                                            2.10.0-1                    alpm                           
 kbookmarks                                     6.32.0-1                    alpm                           
@@ -154,7 +154,7 @@ kcoreaddons                                    6.32.0-1                    alpm
 kcrash                                         6.32.0-1                    alpm                           
 kdbusaddons                                    6.32.0-1                    alpm                           
 kddockwidgets                                  2.5.1-1                     alpm                           
-kdenlive                                       26.08.3-1                   alpm                           
+kdenlive                                       26.12.0-2                   alpm                           
 kernel.org/pub/linux/libs/security/libcap/cap  v1.2.78                     go-module                      
 kernel.org/pub/linux/libs/security/libcap/psx  v1.2.78                     go-module                      
 keyutils                                       1.6.3-4                     alpm                           
@@ -388,7 +388,7 @@ mdadm                                          4.6-2                       alpm
 media-player-info                              26-1                        alpm                           
 mesa                                           1:26.3.1-3                  alpm                           
 minizip                                        1:1.4-1                     alpm                           
-mlt                                            7.42.0-3                    alpm                           
+mlt                                            7.42.0-4                    alpm                           
 mpdecimal                                      4.0.1-3                     alpm                           
 mpfr                                           4.2.2-1                     alpm                           
 mpg123                                         1.33.7-1                    alpm                           
@@ -409,7 +409,7 @@ onetbb                                         2023.2.0-1                  alpm
 oniguruma                                      6.9.10-3                    alpm                           
 openbsd-netcat                                 1.239_1-1                   alpm                           
 opencore-amr                                   0.1.6-2                     alpm                           
-opencv                                         5.1.0-4                     alpm                           
+opencv                                         5.1.0-5                     alpm                           
 opencv                                         510                         java-archive                   
 openexr                                        3.5.5-1                     alpm                           
 openh264                                       2.7.0-1                     alpm                           
@@ -470,9 +470,9 @@ qt6-speech                                     6.12.1-1                    alpm
 qt6-svg                                        6.12.1-1                    alpm                           
 qt6-translations                               6.12.1-1                    alpm                           
 qt6-webchannel                                 6.12.1-1                    alpm                           
-qt6-webengine                                  6.140.0-2                   alpm                           
+qt6-webengine                                  6.140.0-3                   alpm                           
 rav1e                                          0.8.1-3                     alpm                           
-re2                                            2:2025.11.05-6              alpm                           
+re2                                            2:2026.12.08-1              alpm                           
 readline                                       8.3.6-1                     alpm                           
 rsync                                          3.5.2-3                     alpm                           
 rubberband                                     4.0.0-2                     alpm                           
@@ -482,7 +482,7 @@ sed                                            4.10-2                      alpm
 shaderc                                        2026.4-1                    alpm                           
 shadow                                         4.20.4.arch1-1              alpm                           
 shared-mime-info                               2.5.1-2                     alpm                           
-signon-kwallet-extension                       26.08.3-1                   alpm                           
+signon-kwallet-extension                       26.12.0-1                   alpm                           
 signon-plugin-oauth2                           0.25-4                      alpm                           
 signon-ui                                      0.17+20231016-4             alpm                           
 signond                                        8.61-4                      alpm                           
@@ -522,7 +522,6 @@ util-linux-libs                                2.42.4-1                    alpm
 v4l-utils                                      1.32.0-2                    alpm                           
 vapoursynth                                    81                          python                         
 vapoursynth                                    81-1                        alpm                           
-verdict                                        1.4.5-3                     alpm                           
 vid.stab                                       1.1.2-1                     alpm                           
 vim                                            9.2.1453-1                  alpm                           
 vim-runtime                                    9.2.1453-1                  alpm                           
